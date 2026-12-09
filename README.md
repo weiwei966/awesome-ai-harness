@@ -265,6 +265,7 @@ Read the source. This is the fastest way to learn the craft.
 - [Codex CLI](https://github.com/openai/codex) — OpenAI's, in Rust.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) — Google's, Apache-2.0.
 - [Aider](https://github.com/Aider-AI/aider) — Mature, with unusually rigorous repo-map and edit-format engineering.
+- [ProPR](https://github.com/integry/propr) — Shows how a GitHub-driven harness combines a Docker container and Git worktree per task with separate coding and PR review runs.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) — Research-grade, fully open, strong sandboxing story.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) — The ACI paper as running code.
 - [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) — The same team's ~100-line counterpoint: bash as the only tool, no tool-calling API, yet >74% on SWE-bench Verified with a frontier model driving it. The sharpest datapoint in the minimalism debate.
