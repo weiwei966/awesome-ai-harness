@@ -171,6 +171,7 @@ If your harness can run commands, it can run *bad* commands. The 2025-26 converg
 - [Modal Sandboxes](https://modal.com/docs/guide/sandbox) — Sandboxing as a serverless primitive; notable for making per-run isolation cheap enough to be the default.
 - [Cua](https://github.com/trycua/cua) — Sandbox-per-run for computer-use agents: ephemeral macOS/Linux/Windows VMs that reset on every run, so agents are reproducible and the host stays untouched.
 - [Daytona](https://github.com/daytonaio/daytona) — Sandbox infrastructure purpose-built for agent workloads. Note: the open-source repo stopped receiving updates in mid-2026; evaluate accordingly.
+- [Floo](https://pypi.org/project/floo-sandbox/) — Isolated code-execution sandboxes for agents with a Modal-compatible Python API; the design worth studying is the split between persistent workspace files (readable and editable with no machine running) and a micro-VM that attaches only while a command runs, so an idle sandbox keeps its files, env, and identity without holding compute.
 
 ## Safety, Permissions & Human-in-the-Loop
 
