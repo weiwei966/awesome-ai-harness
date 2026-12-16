@@ -312,6 +312,7 @@ Read the source. This is the fastest way to learn the craft.
 - [Strands Agents](https://github.com/strands-agents/harness-sdk) — AWS. Literally named "harness-sdk": build an agent harness and control it end-to-end, any model, any cloud.
 - [AgentScope](https://github.com/agentscope-ai/agentscope) — Alibaba. Notable for real-time interruption and steering mid-loop as first-class primitives.
 - [Youtu-Agent](https://github.com/TencentCloudADP/youtu-agent) — Tencent. Async simple-agent harness tuned for strong benchmark results with open-weight models.
+- [CADground](https://github.com/flatlogic/cadground) — Optelos / Flatlogic. Shows how agent-controlled viewpoints, screenshots and geometric measurements form a feedback loop for reconstructing editable CAD from a real-world scan.
 
 ### Comparative reading
 
