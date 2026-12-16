@@ -170,6 +170,7 @@ If your harness can run commands, it can run *bad* commands. The 2025-26 converg
 - [microsandbox](https://github.com/microsandbox/microsandbox) — Self-hosted microVM isolation with sub-200ms boot; the middle ground between containers-too-weak and VMs-too-slow.
 - [Modal Sandboxes](https://modal.com/docs/guide/sandbox) — Sandboxing as a serverless primitive; notable for making per-run isolation cheap enough to be the default.
 - [Cua](https://github.com/trycua/cua) — Sandbox-per-run for computer-use agents: ephemeral macOS/Linux/Windows VMs that reset on every run, so agents are reproducible and the host stays untouched.
+- [TestMu Embody](https://www.testmuai.com/embody/) — TestMu AI. Lease-per-task isolation applied to real phones, Macs and Linux desktops, not just containers: the agent leases a machine over MCP, a lease ends after 10 idle minutes, and every machine is wiped when it is released.
 - [Daytona](https://github.com/daytonaio/daytona) — Sandbox infrastructure purpose-built for agent workloads. Note: the open-source repo stopped receiving updates in mid-2026; evaluate accordingly.
 
 ## Safety, Permissions & Human-in-the-Loop
