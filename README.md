@@ -210,6 +210,7 @@ Loading every instruction upfront wastes context. Loading them on demand is a ha
 - [Superpowers](https://github.com/obra/superpowers) — Jesse Vincent. An opinionated skill library that treats process discipline itself as an installable capability.
 - [skills.sh](https://www.skills.sh/) — Vercel Labs. The cross-harness skills directory; useful both as a registry and as a corpus of examples.
 - [OpenHands Skills](https://docs.openhands.dev/overview/skills) — The same progressive-disclosure idea in a second major harness — evidence the pattern is a standard, not a vendor feature.
+- [Health Vietnam Skills & MCP](https://healthvietnam.com/en/ai-agent) — Health Vietnam. A production domain case study combining progressive disclosure across 5 `SKILL.md` bundles, `AGENTS.md`, `llms.txt`, and a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools and 60 deterministic clinical calculators) with Zero-PHI and canonical-HTML citation guardrails.
 - [Voyager](https://arxiv.org/abs/2305.16291) — The research ancestor: skill libraries that compose over time.
 
 ## Evaluation & Observability
