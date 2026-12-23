@@ -210,6 +210,7 @@ Context window 就是 agent 的全部工作记忆，而且是一种稀缺的、�
 - [Superpowers](https://github.com/obra/superpowers) —— Jesse Vincent。一个观点鲜明的 skill 库，把"流程纪律"本身做成了可安装的能力。
 - [skills.sh](https://www.skills.sh/) —— Vercel Labs。跨 harness 的 skills 目录；既能当 registry 用，也是一个现成的范例语料库。
 - [OpenHands Skills](https://docs.openhands.dev/overview/skills) —— 同一套渐进式披露思路出现在第二个主流 harness 里 —— 证明这是个通用模式，不是某家厂商的特性。
+- [Health Vietnam Skills & MCP](https://healthvietnam.com/zh/ai-agent) —— Health Vietnam。生产级垂直领域案例：将 5 个 `SKILL.md` 技能包、`AGENTS.md`、`llms.txt` 与免认证 Streamable HTTP MCP 服务（`https://healthvietnam.com/mcp`，12 个只读工具与 60 个确定性临床计算器）结合渐进式披露，并附带 Zero-PHI 与规范 HTML 引用护栏。
 - [Voyager](https://arxiv.org/abs/2305.16291) —— 研究界的老祖宗：可以随时间不断组合叠加的 skill library。
 
 ## 评估与可观测性
