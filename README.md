@@ -155,6 +155,7 @@ Tools are the agent's API to reality. Their names, schemas, return values, and e
 - [Don't Build Multi-Agents](https://cognition.ai/blog/dont-build-multi-agents) — Cognition. The strongest counterargument. Read both.
 - [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) — MAST: the empirical failure taxonomy (specification, inter-agent misalignment, verification) that turns the multi-agent debate from opinion into data.
 - [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) — When does adding agents help? Roughly: when the task decomposes and verification is centralized — the honest synthesis of both camps above.
+- [Plex AI role and handoff contracts](https://github.com/pnetcloud/plex-ai/blob/main/docs/role-contracts.md) — pNet. Shows how a coordinator bounds assignments and verifies structured task handoffs across coding clients.
 
 ## Sandboxing & Runtime Isolation
 

@@ -155,6 +155,7 @@ Context window 就是 agent 的全部工作记忆，而且是一种稀缺的、�
 - [Don't Build Multi-Agents](https://cognition.ai/blog/dont-build-multi-agents) —— Cognition。最有力的反方论证。两篇对照着读。
 - [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) —— MAST：实证的失败分类法（specification、agent 间失调、verification），把多 agent 之争从观点变成了数据。
 - [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) —— 加 agent 到底什么时候有用？大致是：任务可分解、验证集中化的时候 —— 对上面两派最诚实的一次综合。
+- [Plex AI 角色与任务交接规范](https://github.com/pnetcloud/plex-ai/blob/main/docs/role-contracts.md) — pNet。展示协调者如何限定任务范围并校验编码客户端中的结构化交接。
 
 ## 沙箱与运行时隔离
 
