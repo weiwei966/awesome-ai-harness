@@ -186,6 +186,8 @@ If your harness can run commands, it can run *bad* commands. The 2025-26 converg
 - [HumanLayer](https://github.com/humanlayer/humanlayer) — Human-in-the-loop approval as infrastructure.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) — Agentic security review as a GitHub Action.
 
+- [A receipt is not a state change](https://github.com/AIGovDev/aigov-technical-notes/blob/f1ac2911c23ea0eb96faef5a99d9e42084e533e2/03-receipt-versus-effect.md) — AIGov. Two local DuckDB and PyArrow fixtures demonstrate why a signed authorization and executor receipt should be scored separately from independently read-back effects.
+
 Known gap we're tracking: agent identity, OAuth for tools, credential brokering, and secrets management — the auth layer of harness engineering has surprisingly little public writing. Contributions welcome.
 
 ## Protocols & Interop
