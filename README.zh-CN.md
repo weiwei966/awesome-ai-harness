@@ -147,6 +147,7 @@ Context window 就是 agent 的全部工作记忆，而且是一种稀缺的、�
 - [Mem0](https://github.com/mem0ai/mem0) —— 带抽取/整合 pipeline 的记忆层；[配套论文](https://arxiv.org/abs/2504.19413)报告了亮眼的延迟和 benchmark 数字（自报的 —— 厂商自己跑的记忆 benchmark，在这里和任何地方都请保持适度怀疑）。
 - [Graphiti](https://github.com/getzep/graphiti) —— 用带时间感知的知识图谱做 agent 记忆：每条事实都带有效期区间，所以记忆能回答"什么时候什么是真的"。
 - [Are We Ready For An Agent-Native Memory System?](https://arxiv.org/abs/2606.24775) —— 论证外挂式的记忆存储满足不了 agent 真正的需要；一张不错的设计空间地图。
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) —— 把记忆的作用域当成 harness 要做的决定：从轨迹里提炼出的每条经验，按照对谁有用、可以透露什么，归入 user-agent 对、单个用户、单个 agent 或全局。
 - [Crab: A Semantics-Aware Checkpoint/Restore Runtime for Agent Sandboxes](https://arxiv.org/abs/2604.28138) —— 把 session resume 当系统问题来解：重放聊天历史只能救回一小部分崩溃的 session；真正的恢复需要 runtime 级别的 checkpoint。
 
 ## 多 Agent 与编排
